@@ -1,0 +1,14 @@
+[
+  "customer_tenure_days",
+  "days_since_last_success",
+  "failure_reason_bank_timeout",
+  "failure_reason_card_declined",
+  "failure_reason_expired_card",
+  "failure_reason_insufficient_funds",
+  "payment_method_card",
+  "payment_method_netbanking",
+  "payment_method_upi",
+  "plan_amount",
+  "prior_failure_count",
+  "prior_recovery_count"
+]
